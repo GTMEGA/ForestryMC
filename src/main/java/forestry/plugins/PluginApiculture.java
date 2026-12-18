@@ -694,10 +694,10 @@ public class PluginApiculture extends ForestryPlugin {
 			));
 
 			// Mossy Combs
-			RecipeManagers.centrifugeManager.addRecipe(20, items.beeComb.get(EnumHoneyComb.MOSSY, 1), ImmutableMap.of(
-					PluginCore.items.beeswax.getItemStack(), 1.0f,
-					items.honeyDrop.getItemStack(), 0.9f
-			));
+//			RecipeManagers.centrifugeManager.addRecipe(20, items.beeComb.get(EnumHoneyComb.MOSSY, 1), ImmutableMap.of(
+//					PluginCore.items.beeswax.getItemStack(), 1.0f,
+//					items.honeyDrop.getItemStack(), 0.9f
+//			));
 
 			// Mellow Combs
 			RecipeManagers.centrifugeManager.addRecipe(20, items.beeComb.get(EnumHoneyComb.MELLOW, 1), ImmutableMap.of(
